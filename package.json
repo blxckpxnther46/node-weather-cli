@@ -1,0 +1,23 @@
+{
+  "name": "node-weather-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI application to fetch and display weather information",
+  "main": "src/index.js",
+  "bin": {
+    "weather": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
